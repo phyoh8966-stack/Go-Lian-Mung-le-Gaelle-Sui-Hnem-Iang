@@ -16,8 +16,8 @@ export const metadata: Metadata = {
     siteName: "Go Lian Mung & Gaelle Sui Hnem Iang",
     images: [
       {
-        url: `${siteUrl}/og-image.jpg?v=6`,
-        secureUrl: `${siteUrl}/og-image.jpg?v=6`,
+        url: `${siteUrl}/og-image.jpg`,
+        secureUrl: `${siteUrl}/og-image.jpg`,
         type: "image/jpeg",
         width: 1200,
         height: 630,
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     title: "Go Lian Mung & Gaelle Sui Hnem Iang",
     description:
       "Kutsih Thlacam Sawmnak · December 29, 2026 · Hakha Baptist Church, Hakha",
-    images: [`${siteUrl}/og-image.jpg?v=6`],
+    images: [`${siteUrl}/og-image.jpg`],
   },
 };
 
